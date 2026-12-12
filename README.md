@@ -1,6 +1,6 @@
 # AICT Lab 8 - Git and GitHub
 
-Student: Your Name - AI Student
+Student: Your Name - AI Student and Git Learner
 Section: BSAI FALL 2026
 
 My Nickname is Jutt
