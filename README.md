@@ -15,3 +15,4 @@ This repository contains my practice work for the AICT lab on
 version control with Git and GitHub.
 
 Learning Git and GitHub.
+I have successfully completed AICT Lab 8.
